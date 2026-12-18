@@ -1,0 +1,81 @@
+# verify.log — JavaScript from Zero, Episode 2
+# Date: 2026-11-21  Node: v22.23.5
+
+$ node variables.js
+Seeker Cafe
+2
+3
+[exit 0]
+
+$ node const-error.js
+/home/learner/pijuh-academy-code/javascript-from-zero/ep02-variables-and-types/const-error.js:2
+shopName = "Another Cafe";
+         ^
+
+TypeError: Assignment to constant variable.
+    at Object.<anonymous> (/home/learner/pijuh-academy-code/javascript-from-zero/ep02-variables-and-types/const-error.js:2:10)
+    at Module._compile (node:internal/modules/cjs/loader:1781:14)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+
+Node.js v22.23.5
+[exit 1]
+
+$ node var-problem.js
+900
+[exit 0]
+
+$ node let-protects.js
+/home/learner/pijuh-academy-code/javascript-from-zero/ep02-variables-and-types/let-protects.js:2
+let total = 900;
+    ^
+
+SyntaxError: Identifier 'total' has already been declared
+    at wrapSafe (node:internal/modules/cjs/loader:1713:18)
+    at Module._compile (node:internal/modules/cjs/loader:1755:20)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+
+Node.js v22.23.5
+[exit 1]
+
+$ node types.js
+string
+number
+number
+boolean
+undefined
+object
+[exit 0]
+
+$ node receipt.js
+--- Seeker Cafe ---
+Customer: Wanjiku
+Item: Chai and mandazi
+Price: KES 350
+Tip: KES 35
+Total: KES 385
+Paid: false
+Paid: true
+[exit 0]
+
+# Extra checks used in narration
+$ node -p '"350" + 50'
+35050
+
+$ node -p '350 + 50'
+400
+
+$ node -p '0.1 * 350'
+35
+
+# Note for scenes s09 and s12: the screen shows the error output trimmed to lines 2-5
+# (source line, caret, blank line, error message), copied exactly from above. Path line and stack trace omitted, marked with "…".

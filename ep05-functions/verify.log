@@ -1,0 +1,76 @@
+# verify.log — JavaScript from Zero #5: Functions (ep05-functions)
+# Generated 2026-11-26 18:10 UTC on the Gasine PC (Windows 11, Git Bash). All output below is real.
+# Each '$ command' was run from the folder named in the '## folder' header above it.
+# node version: v24.11.0, npm 11.11.0
+
+## ./
+
+$ node -v
+v24.11.0
+[exit 0]
+
+$ npm -v
+11.11.0
+[exit 0]
+
+$ node receipt-functions.js
+Chai: KES 350
+Mandazi: KES 120
+Tip: KES 47
+Total: KES 517
+[exit 0]
+
+$ node hello-function.js
+Hello, Seeker!
+Hello, Seeker!
+[exit 0]
+
+$ node parameters.js
+Hello, Wanjiku!
+Hello, Amina!
+[exit 0]
+
+$ node default-parameter.js
+Hello, Seeker!
+Hello, Wanjiku!
+[exit 0]
+
+$ node param-order.js
+Chai: KES 350
+350: KES Chai
+[exit 0]
+
+$ node tip.js
+Tip: KES 35
+180
+[exit 0]
+
+$ node no-return.js
+Working inside the function
+Result: undefined
+[exit 0]
+
+$ node forgot-brackets.js
+Hello, Seeker!
+[Function: sayHello]
+[exit 0]
+
+$ node mistake-scope.js
+Inside: 385
+C:\Users\you\pijuh\mistake-scope.js:7
+console.log(`Outside: ${total}`);
+                        ^
+
+ReferenceError: total is not defined
+    at Object.<anonymous> (C:\Users\you\pijuh\mistake-scope.js:7:25)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47
+
+Node.js v24.11.0
+[exit 1]

@@ -1,0 +1,74 @@
+# verify.log — ep04-loops
+# Generated 2026-11-21T14:50:54 in /code
+$ node -v
+v22.23.5
+
+$ node table.js
+7 x 1 = 7
+7 x 2 = 14
+7 x 3 = 21
+7 x 4 = 28
+7 x 5 = 35
+7 x 6 = 42
+7 x 7 = 49
+7 x 8 = 56
+7 x 9 = 63
+7 x 10 = 70
+
+$ node no-loop.js
+7 x 1 = 7
+7 x 2 = 14
+7 x 3 = 21
+
+$ node countdown.js
+5
+4
+3
+2
+1
+Liftoff!
+
+$ node shorthand.js
+15
+20
+17
+18
+17
+
+$ node savings.js
+Goal reached in 8 weeks
+Saved: 5600 KES
+
+$ node for-of.js
+S
+e
+e
+k
+e
+r
+Hello from Nairobi!
+Hello from Lagos!
+Hello from Accra!
+
+$ node break-continue.js
+1
+3
+5
+7
+Loop finished
+
+$ timeout 3 node infinite.js; echo "exit code: $?"
+exit code: 124
+
+$ node fixed.js
+Done. count is now 0
+
+$ node quiz.js
+1
+0
+1
+2
+
+$ node running-total.js
+Sum of 1 to 100: 5050
+Even numbers: 50

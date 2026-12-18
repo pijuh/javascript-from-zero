@@ -1,0 +1,72 @@
+# verify.log — ep03-operators-and-conditions
+# Generated 2026-11-21T14:50:53 in /code
+$ node -v
+v22.23.5
+
+$ node fee-checker.js
+Amount: 1990 KES
+Fee: 30 KES
+Total: 2020 KES
+Transaction declined
+
+$ node arithmetic.js
+13
+7
+30
+3.3333333333333335
+1
+8
+
+$ node mixing.js
+52
+3
+10
+
+$ node comparison.js
+true
+false
+true
+false
+true
+true
+
+$ node equality.js
+false
+true
+true
+false
+true
+false
+
+$ node fee1.js
+Free transfer
+
+$ node fee2.js
+Amount: 1500 KES
+Fee: 30 KES
+Total: 1530 KES
+
+$ node logical.js
+false
+true
+false
+
+$ node truthy.js
+false
+false
+false
+false
+false
+true
+true
+true
+
+$ node greeting.js
+Hello, Seeker!
+
+$ node ternary.js
+Free transfer
+
+$ node quiz.js
+string
+false

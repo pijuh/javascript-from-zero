@@ -1,0 +1,107 @@
+[
+ {
+  "course": "JavaScript from Zero",
+  "n": 1,
+  "slug": "javascript-from-zero",
+  "path": "ep01-what-is-javascript",
+  "live": "2026-12-07T00:00:00"
+ },
+ {
+  "course": "JavaScript from Zero",
+  "n": 2,
+  "slug": "javascript-from-zero",
+  "path": "ep02-variables-and-types",
+  "live": "2026-12-09T00:00:00"
+ },
+ {
+  "course": "JavaScript from Zero",
+  "n": 3,
+  "slug": "javascript-from-zero",
+  "path": "ep03-operators-and-conditions",
+  "live": "2026-12-11T00:00:00"
+ },
+ {
+  "course": "JavaScript from Zero",
+  "n": 4,
+  "slug": "javascript-from-zero",
+  "path": "ep04-loops",
+  "live": "2026-12-14T00:00:00"
+ },
+ {
+  "course": "JavaScript from Zero",
+  "n": 5,
+  "slug": "javascript-from-zero",
+  "path": "ep05-functions",
+  "live": "2026-12-16T00:00:00"
+ },
+ {
+  "course": "JavaScript from Zero",
+  "n": 6,
+  "slug": "javascript-from-zero",
+  "path": "ep06-arrays",
+  "live": "2026-12-18T00:00:00"
+ },
+ {
+  "course": "JavaScript from Zero",
+  "n": 7,
+  "slug": "javascript-from-zero",
+  "path": "ep07-objects",
+  "live": "2026-12-21T00:00:00"
+ },
+ {
+  "course": "JavaScript from Zero",
+  "n": 8,
+  "slug": "javascript-from-zero",
+  "path": "ep08-the-dom",
+  "live": "2026-12-23T00:00:00"
+ },
+ {
+  "course": "JavaScript from Zero",
+  "n": 9,
+  "slug": "javascript-from-zero",
+  "path": "ep09-events",
+  "live": "2026-12-25T00:00:00"
+ },
+ {
+  "course": "JavaScript from Zero",
+  "n": 10,
+  "slug": "javascript-from-zero",
+  "path": "ep10-array-methods",
+  "live": "2026-12-28T04:00:00"
+ },
+ {
+  "course": "JavaScript from Zero",
+  "n": 11,
+  "slug": "javascript-from-zero",
+  "path": "ep11-strings-and-dates",
+  "live": "2026-12-30T04:00:00"
+ },
+ {
+  "course": "JavaScript from Zero",
+  "n": 12,
+  "slug": "javascript-from-zero",
+  "path": "ep12-errors-and-debugging",
+  "live": "2027-01-01T00:00:00"
+ },
+ {
+  "course": "JavaScript from Zero",
+  "n": 13,
+  "slug": "javascript-from-zero",
+  "path": "ep13-modules-and-npm",
+  "live": "2027-01-04T00:00:00"
+ },
+ {
+  "course": "JavaScript from Zero",
+  "n": 14,
+  "slug": "javascript-from-zero",
+  "path": "ep14-async-callbacks-promises",
+  "live": "2027-01-06T00:00:00"
+ },
+ {
+  "course": "JavaScript from Zero",
+  "n": 15,
+  "slug": "javascript-from-zero",
+  "path": "ep15-fetch-and-json",
+  "live": "2027-01-08T00:00:00"
+ }
+]
