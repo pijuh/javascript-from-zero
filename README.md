@@ -26,7 +26,7 @@ Each lesson's code is added here the moment its video goes live on YouTube.
 | #4 | Loops | Mon 14 Dec 2026, 00:00 | [watch](https://www.youtube.com/watch?v=0YyeYSi2jew) | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/4) | [ep04-loops](ep04-loops/) |
 | #5 | Functions | Wed 16 Dec 2026, 00:00 | [watch](https://www.youtube.com/watch?v=jl2e9dtfyyg) | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/5) | [ep05-functions](ep05-functions/) |
 | #6 | Arrays | Fri 18 Dec 2026, 00:00 | [watch](https://www.youtube.com/watch?v=FYIzJtVxMc4) | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/6) | [ep06-arrays](ep06-arrays/) |
-| #7 | Objects | Mon 21 Dec 2026, 00:00 | at 00:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/7) | added 21 Dec |
+| #7 | Objects | Mon 21 Dec 2026, 00:00 | [watch](https://www.youtube.com/watch?v=Qg2TGSKyEWE) | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/7) | [ep07-objects](ep07-objects/) |
 | #8 | The DOM | Wed 23 Dec 2026, 00:00 | at 00:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/8) | added 23 Dec |
 | #9 | Events | Fri 25 Dec 2026, 00:00 | at 00:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/9) | added 25 Dec |
 | #10 | map, filter and reduce | Mon 28 Dec 2026, 04:00 | at 04:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/10) | added 28 Dec |

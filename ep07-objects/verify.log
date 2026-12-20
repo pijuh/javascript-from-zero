@@ -1,0 +1,79 @@
+# verify.log — JavaScript from Zero #7: Objects (ep07-objects)
+# Generated 2026-12-02 20:35 UTC in the Pijuh Academy build container (Linux x64). All output below is real.
+# Each '$ command' was run from the folder named in the '## folder' header above it.
+# node version: v22.23.5, npm 10.9.9
+
+## ./
+
+$ node -v
+v22.23.5
+[exit 0]
+
+$ node objects-basics.js
+{ name: 'Chai', price: 350, hot: true }
+Chai
+350
+[exit 0]
+
+$ node objects-change.js
+{ name: 'Chai', price: 300, size: 'large' }
+Chai
+[exit 0]
+
+$ node objects-missing.js
+undefined
+undefined
+/home/learner/pijuh-academy-code/javascript-from-zero/ep07-objects/objects-missing.js:5
+console.log(item.extras.milk);
+                        ^
+
+TypeError: Cannot read properties of undefined (reading 'milk')
+    at Object.<anonymous> (/home/learner/pijuh-academy-code/javascript-from-zero/ep07-objects/objects-missing.js:5:25)
+    at Module._compile (node:internal/modules/cjs/loader:1781:14)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+
+Node.js v22.23.5
+[exit 1]
+
+$ node objects-safe.js
+No extras on this item
+undefined
+[exit 0]
+
+$ node objects-nested.js
+Wanjiku
+2
+Mandazi
+[exit 0]
+
+$ node receipt-object.js
+Receipt for Wanjiku
+Chai: KES 350
+Mandazi: KES 120
+Total: KES 470
+[exit 0]
+
+$ node object-function.js
+Chai: KES 350
+Samosa: KES 80
+[exit 0]
+
+$ node object-reference.js
+0
+Chai Chai Masala
+[exit 0]
+
+$ node object-keys.js
+[ 'name', 'price', 'hot' ]
+name -> Chai
+price -> 350
+hot -> true
+[exit 0]
+
+$ node customer.js
+[exit 0]
