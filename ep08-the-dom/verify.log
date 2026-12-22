@@ -1,0 +1,17 @@
+# verify.log — JavaScript from Zero #8: The DOM (ep08-the-dom)
+# Generated 2026-12-02 20:37 UTC in the Pijuh Academy build container (Linux x64). All output below is real.
+# Each '$ command' was run from the folder named in the '## folder' header above it.
+# node version: v22.23.5, npm 10.9.9
+
+
+# The script records the page HTML after loading (script tags removed), console messages, uncaught errors
+
+# (with the 1-based line number DevTools shows) and the result of each Console command used in the video.
+
+# "static" = index.html with script.js created but still empty.
+
+## dom-receipt/
+
+$ node --check script.js && echo "script.js: syntax OK"
+script.js: syntax OK
+[exit 0]

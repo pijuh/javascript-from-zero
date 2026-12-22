@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Text or HTML?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p id="as-text"></p>
+  <p id="as-html"></p>
+  <script>
+    // Imagine this name came from a form that anyone can fill in.
+    const name = "<b>Wanjiku</b>";
+    document.querySelector("#as-text").textContent = name;
+    document.querySelector("#as-html").innerHTML = name;
+  </script>
+</body>
+</html>
