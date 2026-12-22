@@ -28,13 +28,13 @@ Each lesson's code is added here the moment its video goes live on YouTube.
 | #6 | Arrays | Fri 18 Dec 2026, 00:00 | [watch](https://www.youtube.com/watch?v=FYIzJtVxMc4) | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/6) | [ep06-arrays](ep06-arrays/) |
 | #7 | Objects | Mon 21 Dec 2026, 00:00 | [watch](https://www.youtube.com/watch?v=Qg2TGSKyEWE) | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/7) | [ep07-objects](ep07-objects/) |
 | #8 | The DOM | Wed 23 Dec 2026, 00:00 | at 00:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/8) | added 23 Dec |
-| #9 | Events | Fri 25 Dec 2026, 00:00 | at 00:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/9) | added 25 Dec |
-| #10 | map, filter and reduce | Mon 28 Dec 2026, 04:00 | at 04:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/10) | added 28 Dec |
-| #11 | Strings and Dates | Wed 30 Dec 2026, 04:00 | at 04:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/11) | added 30 Dec |
-| #12 | Errors and Debugging | Fri 01 Jan 2027, 00:00 | at 00:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/12) | added 01 Jan |
-| #13 | Modules and npm | Mon 04 Jan 2027, 00:00 | at 00:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/13) | added 04 Jan |
-| #14 | Callbacks and Promises | Wed 06 Jan 2027, 00:00 | at 00:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/14) | added 06 Jan |
-| #15 | fetch and JSON | Fri 08 Jan 2027, 00:00 | at 00:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/15) | added 08 Jan |
+| #9 | Events | Wed 23 Dec 2026, 09:00 | at 09:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/9) | added 23 Dec |
+| #10 | map, filter and reduce | Wed 23 Dec 2026, 14:00 | at 14:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/10) | added 23 Dec |
+| #11 | Strings and Dates | Wed 23 Dec 2026, 19:00 | at 19:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/11) | added 23 Dec |
+| #12 | Errors and Debugging | Thu 24 Dec 2026, 00:00 | at 00:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/12) | added 24 Dec |
+| #13 | Modules and npm | Thu 24 Dec 2026, 06:00 | at 06:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/13) | added 24 Dec |
+| #14 | Callbacks and Promises | Thu 24 Dec 2026, 12:30 | at 12:30 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/14) | added 24 Dec |
+| #15 | fetch and JSON | Thu 24 Dec 2026, 15:30 | at 15:30 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/15) | added 24 Dec |
 
 ## Your turn challenges
 
