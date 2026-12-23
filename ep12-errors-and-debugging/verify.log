@@ -1,0 +1,174 @@
+# verify.log — JavaScript from Zero #12: Errors and debugging (ep12-errors-and-debugging)
+# Generated 2026-12-02 21:13 UTC in the Pijuh Academy build container (Linux x64). All output below is real.
+# Each '$ command' was run from the folder named in the '## folder' header above it.
+# node version: v22.23.5, npm 10.9.9
+
+## ./
+
+$ node reference-error.js
+Receipt ready
+/home/learner/pijuh-academy-code/javascript-from-zero/ep12-errors-and-debugging/reference-error.js:3
+console.log(totl);
+            ^
+
+ReferenceError: totl is not defined
+    at Object.<anonymous> (/home/learner/pijuh-academy-code/javascript-from-zero/ep12-errors-and-debugging/reference-error.js:3:13)
+    at Module._compile (node:internal/modules/cjs/loader:1781:14)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+
+Node.js v22.23.5
+[exit 1]
+
+$ node syntax-error.js
+/home/learner/pijuh-academy-code/javascript-from-zero/ep12-errors-and-debugging/syntax-error.js:2
+const prices = [350, 120;
+                        ^
+
+SyntaxError: Unexpected token ';'
+    at wrapSafe (node:internal/modules/cjs/loader:1713:18)
+    at Module._compile (node:internal/modules/cjs/loader:1755:20)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+
+Node.js v22.23.5
+[exit 1]
+
+$ node stack.js
+/home/learner/pijuh-academy-code/javascript-from-zero/ep12-errors-and-debugging/stack.js:6
+  return `${item.name}: KES ${item.price}`;
+                 ^
+
+TypeError: Cannot read properties of undefined (reading 'name')
+    at formatLine (/home/learner/pijuh-academy-code/javascript-from-zero/ep12-errors-and-debugging/stack.js:6:18)
+    at printReceipt (/home/learner/pijuh-academy-code/javascript-from-zero/ep12-errors-and-debugging/stack.js:2:10)
+    at Object.<anonymous> (/home/learner/pijuh-academy-code/javascript-from-zero/ep12-errors-and-debugging/stack.js:10:13)
+    at Module._compile (node:internal/modules/cjs/loader:1781:14)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+
+Node.js v22.23.5
+[exit 1]
+
+$ node throw-validate.js
+added Chai
+/home/learner/pijuh-academy-code/javascript-from-zero/ep12-errors-and-debugging/throw-validate.js:3
+    throw new TypeError(`price must be a number, got ${typeof item.price}`);
+    ^
+
+TypeError: price must be a number, got string
+    at addItem (/home/learner/pijuh-academy-code/javascript-from-zero/ep12-errors-and-debugging/throw-validate.js:3:11)
+    at Object.<anonymous> (/home/learner/pijuh-academy-code/javascript-from-zero/ep12-errors-and-debugging/throw-validate.js:11:1)
+    at Module._compile (node:internal/modules/cjs/loader:1781:14)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+
+Node.js v22.23.5
+[exit 1]
+
+$ node try-catch.js
+added Chai
+checked Chai
+skipped Juice: TypeError: price must be a number, got string
+checked Juice
+added Samosa
+checked Samosa
+order has 2 items
+[exit 0]
+
+$ node rethrow.js
+Could not load the saved order
+because: Expected property name or '}' in JSON at position 2 (line 1 column 3)
+[exit 0]
+
+$ node swallow-mistake.js
+Total: 350
+[exit 0]
+
+$ node swallow-fixed.js
+Could not total the order: Cannot read properties of null (reading 'price')
+Total: 350
+[exit 0]
+
+$ node debug-total.js
+after Chai: 350 number
+after Juice: 350120 string
+after Samosa: 35012080 string
+┌─────────┬──────────┬───────┬──────────┐
+│ (index) │ name     │ price │ type     │
+├─────────┼──────────┼───────┼──────────┤
+│ 0       │ 'Chai'   │ 350   │ 'number' │
+│ 1       │ 'Juice'  │ '120' │ 'string' │
+│ 2       │ 'Samosa' │ 80    │ 'number' │
+└─────────┴──────────┴───────┴──────────┘
+[exit 0]
+
+$ node debug-fixed.js
+Total: 550
+[exit 0]
+
+$ node challenge.js
+[exit 0]
+
+## node inspect (built-in debugger), added 2026-12-10 for the s19d terminal scene
+# Run with node v22.23.5. The debugger commands below were piped to stdin, one per prompt, in this order:
+#   sb(10) / c / c / exec total / exec item / exec typeof item.price / .exit
+# (piped input is not echoed, so the raw transcript shows empty 'debug>' prompts where each command was entered)
+$ node inspect debug-total.js
+< Debugger listening on ws://127.0.0.1:9229/5aa4117a-a400-487a-a03f-d596636f93d6
+< For help, see: https://nodejs.org/learn/getting-started/debugging
+< 
+connecting to 127.0.0.1:9229 ... ok
+< Debugger attached.
+< 
+debug> Break on start in debug-total.js:2
+  1 // The total looks wrong. Print the values and their types to find out why.
+> 2 const items = [
+  3   { name: "Chai", price: 350 },
+  4   { name: "Juice", price: "120" },
+debug>   5   { name: "Samosa", price: 80 },
+  6 ];
+  7 
+  8 let total = 0;
+  9 for (const item of items) {
+>10   total += item.price;
+ 11   console.log(`after ${item.name}:`, total, typeof total);
+ 12 }
+ 13 console.table(items.map((item) => ({ name: item.name, price: item.price, type: typeof item.price })));
+ 14 
+debug> debug> break in debug-total.js:10
+  8 let total = 0;
+  9 for (const item of items) {
+>10   total += item.price;
+ 11   console.log(`after ${item.name}:`, total, typeof total);
+ 12 }
+debug> debug> < after Chai: 350 number
+< 
+debug> break in debug-total.js:10
+  8 let total = 0;
+  9 for (const item of items) {
+>10   total += item.price;
+ 11   console.log(`after ${item.name}:`, total, typeof total);
+ 12 }
+debug> 350
+debug> { name: 'Juice', price: '120' }
+debug> 'string'
+debug> 
+[exit 0]
+# On screen (s19d): the same session trimmed to the lines that matter; the typed commands are shown after their prompts, and the listing context lines are cut.
