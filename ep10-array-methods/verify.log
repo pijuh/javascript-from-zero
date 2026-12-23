@@ -1,0 +1,91 @@
+# verify.log — JavaScript from Zero #10: Array methods, map, filter and reduce (ep10-array-methods)
+# Generated 2026-12-02 21:08 UTC in the Pijuh Academy build container (Linux x64). All output below is real.
+# Each '$ command' was run from the folder named in the '## folder' header above it.
+# node version: v22.23.5, npm 10.9.9
+
+## ./
+
+$ node map-basics.js
+[
+  'Chai: KES 350',
+  'Mandazi: KES 120',
+  'Samosa: KES 80',
+  'Chapati: KES 60'
+]
+4 4
+[exit 0]
+
+$ node map-index.js
+1. Chai
+2. Mandazi
+3. Samosa
+4. Chapati
+[exit 0]
+
+$ node filter-basics.js
+[ { name: 'Samosa', price: 80 }, { name: 'Chapati', price: 60 } ]
+menu still has 4 items
+[exit 0]
+
+$ node reduce-basics.js
+Total: 610
+[exit 0]
+
+$ node reduce-steps.js
+sum 0 + Chai 350 = 350
+sum 350 + Mandazi 120 = 470
+sum 470 + Samosa 80 = 550
+sum 550 + Chapati 60 = 610
+Total: 610
+[exit 0]
+
+$ node chain.js
+Paid so far: KES 1020
+[exit 0]
+
+$ node find-some-every.js
+{ name: 'Chai', price: 350 }
+true
+false
+[exit 0]
+
+$ node sort-copy.js
+[ 'Chapati', 'Samosa', 'Mandazi', 'Chai' ]
+[ 'Chai', 'Mandazi', 'Samosa', 'Chapati' ]
+[ 'Chapati', 'Samosa', 'Mandazi', 'Chai' ]
+[exit 0]
+
+$ node map-mistake.js
+[ undefined, undefined, undefined, undefined ]
+[exit 0]
+
+$ node map-fixed.js
+[ 700, 240, 160, 120 ]
+[exit 0]
+
+$ node foreach-mistake.js
+undefined
+[exit 0]
+
+$ node reduce-empty.js
+0
+/home/learner/pijuh-academy-code/javascript-from-zero/ep10-array-methods/reduce-empty.js:4
+console.log(empty.reduce((sum, price) => sum + price));
+                  ^
+
+TypeError: Reduce of empty array with no initial value
+    at Array.reduce (<anonymous>)
+    at Object.<anonymous> (/home/learner/pijuh-academy-code/javascript-from-zero/ep10-array-methods/reduce-empty.js:4:19)
+    at Module._compile (node:internal/modules/cjs/loader:1781:14)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+
+Node.js v22.23.5
+[exit 1]
+
+$ node challenge.js
+[exit 0]

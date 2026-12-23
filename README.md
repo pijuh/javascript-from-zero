@@ -29,7 +29,7 @@ Each lesson's code is added here the moment its video goes live on YouTube.
 | #7 | Objects | Mon 21 Dec 2026, 00:00 | [watch](https://www.youtube.com/watch?v=Qg2TGSKyEWE) | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/7) | [ep07-objects](ep07-objects/) |
 | #8 | The DOM | Wed 23 Dec 2026, 00:00 | [watch](https://www.youtube.com/watch?v=tZDa8LgUvFM) | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/8) | [ep08-the-dom](ep08-the-dom/) |
 | #9 | Events | Wed 23 Dec 2026, 09:00 | [watch](https://www.youtube.com/watch?v=4Z-ZRbxvePc) | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/9) | [ep09-events](ep09-events/) |
-| #10 | map, filter and reduce | Wed 23 Dec 2026, 14:00 | at 14:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/10) | added 23 Dec |
+| #10 | map, filter and reduce | Wed 23 Dec 2026, 14:00 | [watch](https://www.youtube.com/watch?v=3IxXNWySZYk) | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/10) | [ep10-array-methods](ep10-array-methods/) |
 | #11 | Strings and Dates | Wed 23 Dec 2026, 19:00 | at 19:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/11) | added 23 Dec |
 | #12 | Errors and Debugging | Thu 24 Dec 2026, 00:00 | at 00:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/12) | added 24 Dec |
 | #13 | Modules and npm | Thu 24 Dec 2026, 06:00 | at 06:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/13) | added 24 Dec |
