@@ -1,0 +1,70 @@
+# verify.log — JavaScript from Zero #11: Strings and dates (ep11-strings-and-dates)
+# Generated 2026-12-02 21:11 UTC in the Pijuh Academy build container (Linux x64). All output below is real.
+# Each '$ command' was run from the folder named in the '## folder' header above it.
+# node version: v22.23.5, npm 10.9.9
+
+# Dates use fixed moments and the Africa/Nairobi time zone, so the output does not depend on when or where it runs.
+
+## ./
+
+$ node strings-basics.js
+[Wanjiku Kamau] 13
+WANJIKU KAMAU
+W Wanjiku
+true true
+[exit 0]
+
+$ node split-join.js
+[ 'Chai', 'Mandazi', 'Samosa' ]
+3 items
+Chai + Mandazi + Samosa
+Chai / Mandazi / Samosa
+[exit 0]
+
+$ node search.js
+false
+[ 'Chai', 'Chapati' ]
+[exit 0]
+
+$ node immutable-mistake.js
+seeker cafe
+SEEKER CAFE
+[exit 0]
+
+$ node receipt-lines.js
+Chai......   350
+Mandazi...   120
+Samosa....    80
+Total.....   550
+[exit 0]
+
+$ node money.js
+333.3333333333333
+333.33
+0.30000000000000004
+Ksh 1,000.00
+[exit 0]
+
+$ node dates-basics.js
+2026-12-28T15:00:00.000Z
+2026 11 28
+Monday, 28 December 2026 at 18:00
+[exit 0]
+
+$ node month-mistake.js
+Mon Jan 25 2027
+Fri Dec 25 2026
+[exit 0]
+
+$ TZ=Africa/Nairobi node month-mistake.js
+Mon Jan 25 2027
+Fri Dec 25 2026
+[exit 0]
+
+$ node date-math.js
+2027-01-04
+21 days since launch
+[exit 0]
+
+$ node challenge.js
+[exit 0]
