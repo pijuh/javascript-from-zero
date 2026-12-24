@@ -1,0 +1,60 @@
+# verify.log — JavaScript from Zero #14: Async, callbacks and promises (ep14-async-callbacks-promises)
+# Generated 2026-12-09 21:09 UTC in the Pijuh Academy build container (Linux x64). All output below is real.
+# Each '$ command' was run from the folder named in the '## folder' header above it.
+# node version: v22.23.5, npm 10.9.9
+
+## kitchen/
+
+$ node timer.js
+Order placed
+Waiting for the kitchen...
+Chai is ready
+[exit 0]
+
+$ node read-callback.js
+Reading files...
+Could not read orders: ENOENT: no such file or directory, open 'missing.json'
+Orders file has 94 characters
+[exit 0]
+
+$ node nested.js
+Chai ready
+Mandazi ready
+Samosa ready
+Order complete
+[exit 0]
+
+$ node promise-then.js
+Promise { <pending> }
+Chai ready
+Promise { 'Chai ready' }
+[exit 0]
+
+$ node chain.js
+Chai ready
+Mandazi ready
+Problem: Samosa is sold out
+[exit 0]
+
+$ node serve.js
+Serving has started
+Chai ready
+Mandazi ready
+Problem: Samosa is sold out
+Kitchen closed for this order
+[exit 0]
+
+$ node forgot-await.js
+Message: Promise { <pending> }
+Shouting: [OBJECT PROMISE]
+[exit 0]
+
+$ node together.js
+one by one: 801.487ms
+together: 400.759ms
+[ 'Chai ready', 'Mandazi ready' ]
+[exit 0]
+
+$ node read-await.js
+Orders file has 94 characters
+[exit 0]
