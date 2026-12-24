@@ -34,7 +34,7 @@ Each lesson's code is added here the moment its video goes live on YouTube.
 | #12 | Errors and Debugging | Thu 24 Dec 2026, 00:00 | [watch](https://www.youtube.com/watch?v=FavkWfMJ8Xc) | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/12) | [ep12-errors-and-debugging](ep12-errors-and-debugging/) |
 | #13 | Modules and npm | Thu 24 Dec 2026, 06:00 | [watch](https://www.youtube.com/watch?v=U2Gd78Tgeng) | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/13) | [ep13-modules-and-npm](ep13-modules-and-npm/) |
 | #14 | Callbacks and Promises | Thu 24 Dec 2026, 12:30 | [watch](https://www.youtube.com/watch?v=WkPVp7a-4Gw) | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/14) | [ep14-async-callbacks-promises](ep14-async-callbacks-promises/) |
-| #15 | fetch and JSON | Thu 24 Dec 2026, 15:30 | at 15:30 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/15) | added 24 Dec |
+| #15 | fetch and JSON | Thu 24 Dec 2026, 15:30 | [watch](https://www.youtube.com/watch?v=XrxMY3ExCLM) | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/15) | [ep15-fetch-and-json](ep15-fetch-and-json/) |
 
 ## Your turn challenges
 

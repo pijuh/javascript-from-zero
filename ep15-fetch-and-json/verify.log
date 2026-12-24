@@ -1,0 +1,103 @@
+# verify.log — JavaScript from Zero #15: fetch and JSON (ep15-fetch-and-json)
+# Generated 2026-12-09 21:11 UTC in the Pijuh Academy build container (Linux x64). All output below is real.
+# Each '$ command' was run from the folder named in the '## folder' header above it.
+# node version: v22.23.5, npm 10.9.9
+
+## cafe-api/
+
+$ node json-basics.js
+{"customer":"Wanjiku","items":["Chai","Mandazi"],"total":470,"paid":false}
+string
+{
+  "customer": "Wanjiku",
+  "items": [
+    "Chai",
+    "Mandazi"
+  ],
+  "total": 470,
+  "paid": false
+}
+Mandazi 500
+[exit 0]
+
+$ node json-mistake.js
+<anonymous_script>:1
+{ 'customer': 'Wanjiku' }
+  ^
+
+SyntaxError: Expected property name or '}' in JSON at position 2 (line 1 column 3)
+    at JSON.parse (<anonymous>)
+    at file:///home/learner/pijuh-academy-code/javascript-from-zero/ep15-fetch-and-json/cafe-api/json-mistake.js:3:20
+    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
+
+Node.js v22.23.5
+[exit 1]
+
+# Start the practice server in the background (in the video: a second terminal running node server.js)
+$ (nohup node server.js > server.log 2>&1 &) ; sleep 0.6; cat server.log
+Cafe API on http://localhost:3000
+[exit 0]
+
+$ node fetch-menu.js
+200 application/json
+Chai......   350
+Mandazi...   120
+Samosa....    80
+[exit 0]
+
+$ python3 browser15.py
+{"browser": "Chromium 157.0.8103.78"}
+{"name": "menu", "url": "http://localhost:3000/menu", "html": "<pre>[{\"id\":1,\"name\":\"Chai\",\"price\":350,\"available\":true},{\"id\":2,\"name\":\"Mandazi\",\"price\":120,\"available\":true},{\"id\":3,\"name\":\"Samosa\",\"price\":80,\"available\":false}]</pre><div class=\"json-formatter-container\"></div>", "text": "[{\"id\":1,\"name\":\"Chai\",\"price\":350,\"available\":true},{\"id\":2,\"name\":\"Mandazi\",\"price\":120,\"available\":true},{\"id\":3,\"name\":\"Samosa\",\"price\":80,\"available\":false}]"}
+[exit 0]
+
+$ node fetch-404.js
+status: 404 ok: false
+<anonymous_script>:1
+Not found
+^
+
+SyntaxError: Unexpected token 'N', "Not found" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at parseJSONFromBytes (node:internal/deps/undici/undici:5959:19)
+    at successSteps (node:internal/deps/undici/undici:5940:27)
+    at fullyReadBody (node:internal/deps/undici/undici:4832:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async consumeBody (node:internal/deps/undici/undici:5949:7)
+    at async file:///home/learner/pijuh-academy-code/javascript-from-zero/ep15-fetch-and-json/cafe-api/fetch-404.js:4:14
+
+Node.js v22.23.5
+[exit 1]
+
+$ node fetch-safe.js
+Menu has 3 items
+Request failed: 404 for http://localhost:3000/menus
+fetch failed - ECONNREFUSED
+[exit 0]
+
+$ node post-order.js
+201
+{
+  id: 101,
+  customer: 'Otieno',
+  items: [ 'Chai' ],
+  total: 350,
+  status: 'received'
+}
+[exit 0]
+
+$ node post-order.js
+201
+{
+  id: 102,
+  customer: 'Otieno',
+  items: [ 'Chai' ],
+  total: 350,
+  status: 'received'
+}
+[exit 0]
+
+$ pkill -f "node server[.]js"; rm -f server.log; echo server stopped
+server stopped
+[exit 0]
