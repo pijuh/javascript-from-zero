@@ -32,7 +32,7 @@ Each lesson's code is added here the moment its video goes live on YouTube.
 | #10 | map, filter and reduce | Wed 23 Dec 2026, 14:00 | [watch](https://www.youtube.com/watch?v=3IxXNWySZYk) | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/10) | [ep10-array-methods](ep10-array-methods/) |
 | #11 | Strings and Dates | Wed 23 Dec 2026, 19:00 | [watch](https://www.youtube.com/watch?v=Rj-QVwEc5MU) | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/11) | [ep11-strings-and-dates](ep11-strings-and-dates/) |
 | #12 | Errors and Debugging | Thu 24 Dec 2026, 00:00 | [watch](https://www.youtube.com/watch?v=FavkWfMJ8Xc) | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/12) | [ep12-errors-and-debugging](ep12-errors-and-debugging/) |
-| #13 | Modules and npm | Thu 24 Dec 2026, 06:00 | at 06:00 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/13) | added 24 Dec |
+| #13 | Modules and npm | Thu 24 Dec 2026, 06:00 | [watch](https://www.youtube.com/watch?v=U2Gd78Tgeng) | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/13) | [ep13-modules-and-npm](ep13-modules-and-npm/) |
 | #14 | Callbacks and Promises | Thu 24 Dec 2026, 12:30 | at 12:30 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/14) | added 24 Dec |
 | #15 | fetch and JSON | Thu 24 Dec 2026, 15:30 | at 15:30 | [open](https://academy.pijuh.com/courses/javascript-from-zero/episode/15) | added 24 Dec |
 
